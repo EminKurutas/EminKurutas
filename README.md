@@ -1,80 +1,101 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:101010,100:8b0000&amp;height=180&amp;section=header&amp;text=EMIN%20KURUTAS&amp;fontSize=48&amp;fontColor=ffffff&amp;desc=SOFTWARE%20%2F%20GAME%20DEVELOPMENT&amp;descSize=16&amp;descAlignY=75" alt="Emin Kurutas — Software and Game Development" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:000000,60:4a0000,100:c00000&amp;height=210&amp;section=header&amp;text=EMIN%20KURUTAS&amp;fontSize=62&amp;fontColor=ff2a2a&amp;fontAlignY=38&amp;desc=GAME%20DEVELOPER%20%2F%2F%20GODOT&amp;descSize=17&amp;descAlignY=60&amp;descColor=ffffff&amp;animation=fadeIn" alt="Emin Kurutas — Game Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;pause=1000&amp;color=FF4545&amp;center=true&amp;vCenter=true&amp;width=450&amp;lines=BUILD.+DEBUG.+REPEAT.;Software+Developer;Game+Development+with+Godot" alt="Build. Debug. Repeat." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=800&amp;size=22&amp;duration=2200&amp;pause=700&amp;color=FF2A2A&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=BUILD.+DEBUG.+REPEAT.;BUGS+ARE+FUEL.;STYLE+IS+EVERYTHING.;NOW+LOADING%3A+HUNTER+OF+AGES" alt="Build. Debug. Repeat." />
 
-</div>
-
-## 01 / About me
-
-I'm a student and software developer interested in building applications, games and interactive experiences. I enjoy solving technical problems, exploring new technologies and turning ideas into playable projects.
-
-- Developing games with Godot.
-- Exploring software development and game mechanics.
-- Interested in computer hardware and troubleshooting.
-
-### Terminal // Operator profile
-
-```yaml
-USER: Emin Kurutas
-CLASS: Software & Game Developer
-ENGINE: Godot
-STATUS: ONLINE
-
-CURRENT_OBJECTIVES:
-  - Build engaging game mechanics
-  - Improve software architecture
-  - Turn ideas into playable experiences
-
-BUGS: UNFORTUNATELY ALIVE
-```
-
-## 02 / Tech stack
-
-![Python](https://img.shields.io/badge/Python-151515?style=for-the-badge&logo=python&logoColor=FF4545)
-![C#](https://img.shields.io/badge/C%23-151515?style=for-the-badge&logo=dotnet&logoColor=FF4545)
-![HTML5](https://img.shields.io/badge/HTML5-151515?style=for-the-badge&logo=html5&logoColor=FF4545)
-![CSS3](https://img.shields.io/badge/CSS3-151515?style=for-the-badge&logo=css&logoColor=FF4545)
-![Dart](https://img.shields.io/badge/Dart-151515?style=for-the-badge&logo=dart&logoColor=FF4545)
-![Flutter](https://img.shields.io/badge/Flutter-151515?style=for-the-badge&logo=flutter&logoColor=FF4545)
-![Godot](https://img.shields.io/badge/Godot-151515?style=for-the-badge&logo=godotengine&logoColor=FF4545)
-![GitHub](https://img.shields.io/badge/GitHub-151515?style=for-the-badge&logo=github&logoColor=FF4545)
-
-## 03 / Current project
-
-**Deckbuilding roguelike — Godot**
-
-An experimental game inspired by Slay the Spire, exploring card-based combat and roguelike mechanics.
-
-### Public repository
-
-[**raynet-glossary**](https://github.com/EminKurutas/raynet-glossary) — Explore the source code.
-
-## 04 / Developer telemetry
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/EminKurutas/EminKurutas/output/snake.svg" alt="Animated contribution snake" />
-
-</div>
-
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=EminKurutas&amp;show_icons=true&amp;hide_border=true&amp;bg_color=101010&amp;title_color=ff4545&amp;icon_color=ff4545&amp;text_color=eeeeee" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EminKurutas&amp;layout=compact&amp;hide_border=true&amp;bg_color=101010&amp;title_color=ff4545&amp;text_color=eeeeee" alt="Public repository languages" />
-
-[**View native GitHub contribution activity →**](https://github.com/EminKurutas#contribution-activity)
-
-<img src="https://komarev.com/ghpvc/?username=EminKurutas&amp;color=8b0000&amp;style=flat-square&amp;label=PROFILE+VIEWS" alt="Profile views" />
+![Status](https://img.shields.io/badge/STATUS-ONLINE-ff2a2a?style=for-the-badge&labelColor=000000)
+![Location](https://img.shields.io/badge/LOCATION-T%C3%9CRK%C4%B0YE-ff2a2a?style=for-the-badge&labelColor=000000)
+![Team](https://img.shields.io/badge/SQUAD-AM0--DEVS-ff2a2a?style=for-the-badge&labelColor=000000)
 
 </div>
 
 ---
 
+## `LAYER 0` // PRELUDE
+
+I'm a student and game developer who turns ideas into playable things. I like fast feedback, sharp mechanics and solving the problems that show up between an idea and a working game.
+
+```yaml
+UNIT:      Emin Kurutas
+CLASS:     Game & Software Developer
+WEAPON:    Godot Engine
+HP:        ████████████████████ 100%
+STATUS:    ONLINE
+
+OBJECTIVES:
+  - Build mechanics that feel good to play
+  - Keep the code clean under pressure
+  - Ship it, then make it bloodier
+
+BUGS:      STILL ALIVE (for now)
+```
+
+---
+
+## `LAYER 1` // ARSENAL
+
 <div align="center">
 
-`SYSTEM ONLINE // ALWAYS BUILDING`
+![Godot](https://img.shields.io/badge/Godot-000000?style=for-the-badge&logo=godotengine&logoColor=FF2A2A)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FF2A2A)
+![C#](https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=dotnet&logoColor=FF2A2A)
+![Dart](https://img.shields.io/badge/Dart-000000?style=for-the-badge&logo=dart&logoColor=FF2A2A)
+![Flutter](https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=FF2A2A)
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FF2A2A)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=FF2A2A)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF2A2A)
+
+</div>
+
+### STYLE METER
+
+```diff
+- [ULTRAKILL]  Game Development ........ can't stop, won't stop
+- [SSS]        Godot / GDScript ........ main weapon
+- [SS]         Gameplay & Mechanics .... cards, combos, roguelike loops
+- [S]          Python .................. tools, scripts, automation
+- [A]          C# / .NET ............... still reloading
+- [B]          Dart & Flutter .......... side arm
+```
+
+---
+
+## `LAYER 2` // CURRENT MISSION: HUNTER OF AGES
+
+<div align="center">
+
+<img width="100%" src="assets/combat.png" alt="Hunter of Ages — combat in the Wild West" />
+
+</div>
+
+A turn-based deckbuilding roguelike built in **Godot 4**. One gunslinger, a broken pocket watch and three eras to fight through.
+
+| | |
+|---|---|
+| **ERAS** | Wild West → Stone Age → Time Fortress |
+| **MODES** | Story campaign with chapters · Endless mode with record depths |
+| **ROSTER** | 6 heroes and 23 enemies, every one rigged and animated in 2D |
+| **NEMESIS** | Enemies that kill you remember you, and steal your cards |
+| **LANGUAGES** | Türkçe · English · Deutsch · Español · Français · Italiano |
+| **QUALITY** | 230+ automated tests |
+
+<div align="center">
+
+<img width="49%" src="assets/menu.png" alt="Hunter of Ages — main menu" /> <img width="49%" src="assets/characters.png" alt="Hunter of Ages — all characters" />
+
+<sub>Developed with **AM0-Devs**. The repository is private for now.</sub>
+
+</div>
+
+---
+
+## `LAYER 3` // TELEMETRY
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/EminKurutas/EminKurutas/output/snake.svg" alt="Animated contribution snake" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:c00000,40:4a0000,100:000000&amp;height=110&amp;section=footer" alt="" />
 
 </div>
