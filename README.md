@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:000000,60:4a0000,100:c00000&amp;height=210&amp;section=header&amp;text=EMIN%20KURUTAS&amp;fontSize=62&amp;fontColor=ff2a2a&amp;fontAlignY=38&amp;desc=GAME%20DEVELOPER%20%2F%2F%20GODOT&amp;descSize=17&amp;descAlignY=60&amp;descColor=ffffff&amp;animation=fadeIn" alt="Emin Kurutas — Game Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=800&amp;size=22&amp;duration=2200&amp;pause=700&amp;color=FF2A2A&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=BUILD.+DEBUG.+REPEAT.;BUGS+ARE+FUEL.;STYLE+IS+EVERYTHING.;NOW+LOADING%3A+HUNTER+OF+AGES" alt="Build. Debug. Repeat." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=800&amp;size=22&amp;duration=2200&amp;pause=700&amp;color=FF2A2A&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=BUILD.+DEBUG.+REPEAT.;BUGS+ARE+FUEL.;STYLE+IS+EVERYTHING." alt="Build. Debug. Repeat." />
 
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-ff2a2a?style=for-the-badge&labelColor=000000)
 ![Location](https://img.shields.io/badge/LOCATION-T%C3%9CRK%C4%B0YE-ff2a2a?style=for-the-badge&labelColor=000000)
@@ -61,23 +61,7 @@ BUGS:      STILL ALIVE (for now)
 
 ---
 
-## `LAYER 2` // CURRENT MISSION: HUNTER OF AGES
-
-<div align="center">
-
-<a href="https://github.com/EminKurutas/Hunter-of-Ages"><img width="100%" src="https://raw.githubusercontent.com/EminKurutas/Hunter-of-Ages/main/assets/combat.png" alt="Hunter of Ages — combat in the Wild West" /></a>
-
-A turn-based deckbuilding roguelike built in **Godot 4**.<br/>One gunslinger, a broken pocket watch and three eras to fight through.
-
-<a href="https://github.com/EminKurutas/Hunter-of-Ages"><img src="https://img.shields.io/badge/VIEW%20THE%20GAME-HUNTER%20OF%20AGES-ff2a2a?style=for-the-badge&amp;labelColor=000000" alt="View Hunter of Ages" /></a>
-
-<sub>Developed with **AM0-Devs**.</sub>
-
-</div>
-
----
-
-## `LAYER 3` // TELEMETRY
+## `LAYER 2` // TELEMETRY
 
 <div align="center">
 
@@ -87,7 +71,7 @@ A turn-based deckbuilding roguelike built in **Godot 4**.<br/>One gunslinger, a 
 
 ---
 
-## `LAYER 4` // TRANSMISSION
+## `LAYER 3` // TRANSMISSION
 
 <div align="center">
 
