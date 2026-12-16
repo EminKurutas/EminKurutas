@@ -55,6 +55,13 @@ An experimental game inspired by Slay the Spire, exploring card-based combat and
 
 <div align="center">
 
+<img width="100%" src="https://raw.githubusercontent.com/EminKurutas/EminKurutas/output/snake.svg" alt="Animated contribution snake" />
+
+</div>
+
+
+<div align="center">
+
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=EminKurutas&amp;show_icons=true&amp;hide_border=true&amp;bg_color=101010&amp;title_color=ff4545&amp;icon_color=ff4545&amp;text_color=eeeeee" alt="GitHub stats" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EminKurutas&amp;layout=compact&amp;hide_border=true&amp;bg_color=101010&amp;title_color=ff4545&amp;text_color=eeeeee" alt="Public repository languages" />
 
