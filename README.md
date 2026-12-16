@@ -65,26 +65,13 @@ BUGS:      STILL ALIVE (for now)
 
 <div align="center">
 
-<img width="100%" src="assets/combat.png" alt="Hunter of Ages — combat in the Wild West" />
+<a href="https://github.com/EminKurutas/Hunter-of-Ages"><img width="100%" src="https://raw.githubusercontent.com/EminKurutas/Hunter-of-Ages/main/assets/combat.png" alt="Hunter of Ages — combat in the Wild West" /></a>
 
-</div>
+A turn-based deckbuilding roguelike built in **Godot 4**.<br/>One gunslinger, a broken pocket watch and three eras to fight through.
 
-A turn-based deckbuilding roguelike built in **Godot 4**. One gunslinger, a broken pocket watch and three eras to fight through.
+<a href="https://github.com/EminKurutas/Hunter-of-Ages"><img src="https://img.shields.io/badge/VIEW%20THE%20GAME-HUNTER%20OF%20AGES-ff2a2a?style=for-the-badge&amp;labelColor=000000" alt="View Hunter of Ages" /></a>
 
-| | |
-|---|---|
-| **ERAS** | Wild West → Stone Age → Time Fortress |
-| **MODES** | Story campaign with chapters · Endless mode with record depths |
-| **ROSTER** | 6 heroes and 23 enemies, every one rigged and animated in 2D |
-| **NEMESIS** | Enemies that kill you remember you, and steal your cards |
-| **LANGUAGES** | Türkçe · English · Deutsch · Español · Français · Italiano |
-| **QUALITY** | 230+ automated tests |
-
-<div align="center">
-
-<img width="49%" src="assets/menu.png" alt="Hunter of Ages — main menu" /> <img width="49%" src="assets/characters.png" alt="Hunter of Ages — all characters" />
-
-<sub>Developed with **AM0-Devs**. The repository is private for now.</sub>
+<sub>Developed with **AM0-Devs**.</sub>
 
 </div>
 
