@@ -96,6 +96,24 @@ A turn-based deckbuilding roguelike built in **Godot 4**. One gunslinger, a brok
 
 <img width="100%" src="https://raw.githubusercontent.com/EminKurutas/EminKurutas/output/snake.svg" alt="Animated contribution snake" />
 
+</div>
+
+---
+
+## `LAYER 4` // TRANSMISSION
+
+<div align="center">
+
+`COMMUNICATION CHANNELS // OPEN`
+
+<a href="mailto:eminkurutas005@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&amp;logo=gmail&amp;logoColor=FF2A2A" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/emin-kuruta%C5%9F-878496387/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&amp;logo=linkedin&amp;logoColor=FF2A2A" alt="LinkedIn" /></a>
+<a href="https://steamcommunity.com/profiles/76561198864778830/"><img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&amp;logo=steam&amp;logoColor=FF2A2A" alt="Steam" /></a>
+
+<sub>Open to game development, collaboration and new ideas.</sub>
+
+`END OF TRANSMISSION`
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:c00000,40:4a0000,100:000000&amp;height=110&amp;section=footer" alt="" />
 
 </div>
