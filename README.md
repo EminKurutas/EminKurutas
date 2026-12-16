@@ -61,17 +61,7 @@ BUGS:      STILL ALIVE (for now)
 
 ---
 
-## `LAYER 2` // TELEMETRY
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/EminKurutas/EminKurutas/output/snake.svg" alt="Animated contribution snake" />
-
-</div>
-
----
-
-## `LAYER 3` // TRANSMISSION
+## `LAYER 2` // TRANSMISSION
 
 <div align="center">
 
